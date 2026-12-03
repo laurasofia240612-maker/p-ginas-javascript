@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <form id="registro">
+    <label for="nombre">Nombre:</label>
+    <input id="nombre" type="text">
+    <p id="vistaNombre"></p>
+
+    <label for="edad">Edad:</label>
+    <input id="edad" type="number" min="1" max="99">
+    <p id="estadoEdad"></p>
+
+    <label for="modalidad">Modalidad:</label>
+    <select id="modalidad">
+        <option value="">Seleccione</option>
+        <option value="presencial">Presencial</option>
+        <option value="virtual">Virtual</option>
+    </select>
+    <p id="infoModalidad"></p>
+
+    <label for="correo">Correo Electronico:</label>
+    <input id="correo" type="email">
+    <p id="tipoCorreo"></p>
+
+<!--Reto de ampliación-->
+    <label for="estudiante">Experiencia:</label>
+    <select id="estudiante">
+        <option value="">Seleccione</option>
+        <option value="principiante">Principiante</option>
+        <option value="intermedio">Intermedio</option>
+        <option value="avanzado">Avanzado</option>
+    </select>
+    <p id="infoEstudiante"></p>
+
+    <button type="submit">Registrarse</button>
+    </form>
+
+    <p id="resultado"></p>
+    <script src="js/app.js"></script>
+</body>
+</html>
